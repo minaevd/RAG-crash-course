@@ -1,5 +1,7 @@
 # RAG Crash Course
 
+[Русская версия](README.ru.md)
+
 Learn Retrieval Augmented Generation (RAG) from absolute basics by building
 one, piece by piece, in plain Python. No prior AI or machine learning
 knowledge is needed. If you can read simple Python, you can follow along.
