@@ -1,5 +1,7 @@
 # Setup
 
+[Русская версия](SETUP.ru.md)
+
 This guide takes you from a blank machine to running the notebooks.
 Follow it top to bottom. It covers macOS, Windows, and Linux.
 
