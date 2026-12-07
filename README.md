@@ -19,17 +19,27 @@ see how a framework (LangChain) wraps the same steps.
 
 Work through the notebooks in order. Each one builds on the previous.
 
-| # | Notebook | What you learn |
-|---|----------|----------------|
-| 1 | [01-what-is-rag.ipynb](notebooks/01-what-is-rag.ipynb) | Why LLMs fail on private data, and how RAG fixes it |
-| 2 | [02-calling-an-llm.ipynb](notebooks/02-calling-an-llm.ipynb) | Your first API call, prompts, roles, temperature |
-| 3 | [03-embeddings.ipynb](notebooks/03-embeddings.ipynb) | Turning text into numbers, measuring similarity |
-| 4 | [04-chunking.ipynb](notebooks/04-chunking.ipynb) | Splitting documents into pieces an LLM can use |
-| 5 | [05-vector-search.ipynb](notebooks/05-vector-search.ipynb) | Storing and searching chunks with ChromaDB |
-| 6 | [06-build-a-rag-pipeline.ipynb](notebooks/06-build-a-rag-pipeline.ipynb) | Wiring everything into a working RAG system |
-| 7 | [07-rag-with-langchain.ipynb](notebooks/07-rag-with-langchain.ipynb) | The same pipeline with LangChain, in far fewer lines |
+| # | Notebook | What you learn | Colab |
+|---|----------|----------------|-------|
+| 1 | [01-what-is-rag.ipynb](notebooks/01-what-is-rag.ipynb) | Why LLMs fail on private data, and how RAG fixes it | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/01-what-is-rag.ipynb) |
+| 2 | [02-calling-an-llm.ipynb](notebooks/02-calling-an-llm.ipynb) | Your first API call, prompts, roles, temperature | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/02-calling-an-llm.ipynb) |
+| 3 | [03-embeddings.ipynb](notebooks/03-embeddings.ipynb) | Turning text into numbers, measuring similarity | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/03-embeddings.ipynb) |
+| 4 | [04-chunking.ipynb](notebooks/04-chunking.ipynb) | Splitting documents into pieces an LLM can use | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/04-chunking.ipynb) |
+| 5 | [05-vector-search.ipynb](notebooks/05-vector-search.ipynb) | Storing and searching chunks with ChromaDB | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/05-vector-search.ipynb) |
+| 6 | [06-build-a-rag-pipeline.ipynb](notebooks/06-build-a-rag-pipeline.ipynb) | Wiring everything into a working RAG system | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/06-build-a-rag-pipeline.ipynb) |
+| 7 | [07-rag-with-langchain.ipynb](notebooks/07-rag-with-langchain.ipynb) | The same pipeline with LangChain, in far fewer lines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks/07-rag-with-langchain.ipynb) |
 
 ## Getting started
+
+### Fastest: Google Colab
+
+Click any "Open in Colab" badge above. Nothing to install: each notebook's
+first code cell installs the packages and downloads the course data. You
+only need an OpenAI API key, saved in Colab Secrets (the key icon on the
+left) under the name OPENAI_API_KEY with Notebook access turned on. See
+[SETUP.md](SETUP.md#run-in-google-colab) for details.
+
+### On your own computer
 
 Follow [SETUP.md](SETUP.md). It covers everything from installing Python
 to getting an OpenAI API key. Total setup time is about 15 minutes.
