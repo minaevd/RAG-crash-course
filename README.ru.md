@@ -22,19 +22,30 @@
 
 Проходите ноутбуки по порядку. Каждый опирается на предыдущий.
 
-| № | Ноутбук | Что вы изучите |
-|---|---------|----------------|
-| 1 | [01-what-is-rag.ipynb](notebooks_ru/01-what-is-rag.ipynb) | Почему LLM ошибаются на закрытых данных и как RAG это исправляет |
-| 2 | [02-calling-an-llm.ipynb](notebooks_ru/02-calling-an-llm.ipynb) | Первый вызов API, промпты, роли, температура |
-| 3 | [03-embeddings.ipynb](notebooks_ru/03-embeddings.ipynb) | Как превратить текст в числа и измерить сходство |
-| 4 | [04-chunking.ipynb](notebooks_ru/04-chunking.ipynb) | Как разбить документы на фрагменты, с которыми может работать LLM |
-| 5 | [05-vector-search.ipynb](notebooks_ru/05-vector-search.ipynb) | Хранение фрагментов и поиск по ним в ChromaDB |
-| 6 | [06-build-a-rag-pipeline.ipynb](notebooks_ru/06-build-a-rag-pipeline.ipynb) | Сборка всех частей в работающую RAG-систему |
-| 7 | [07-rag-with-langchain.ipynb](notebooks_ru/07-rag-with-langchain.ipynb) | Тот же конвейер на LangChain, в разы короче |
+| № | Ноутбук | Что вы изучите | Colab |
+|---|---------|----------------|-------|
+| 1 | [01-what-is-rag.ipynb](notebooks_ru/01-what-is-rag.ipynb) | Почему LLM ошибаются на закрытых данных и как RAG это исправляет | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/01-what-is-rag.ipynb) |
+| 2 | [02-calling-an-llm.ipynb](notebooks_ru/02-calling-an-llm.ipynb) | Первый вызов API, промпты, роли, температура | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/02-calling-an-llm.ipynb) |
+| 3 | [03-embeddings.ipynb](notebooks_ru/03-embeddings.ipynb) | Как превратить текст в числа и измерить сходство | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/03-embeddings.ipynb) |
+| 4 | [04-chunking.ipynb](notebooks_ru/04-chunking.ipynb) | Как разбить документы на фрагменты, с которыми может работать LLM | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/04-chunking.ipynb) |
+| 5 | [05-vector-search.ipynb](notebooks_ru/05-vector-search.ipynb) | Хранение фрагментов и поиск по ним в ChromaDB | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/05-vector-search.ipynb) |
+| 6 | [06-build-a-rag-pipeline.ipynb](notebooks_ru/06-build-a-rag-pipeline.ipynb) | Сборка всех частей в работающую RAG-систему | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/06-build-a-rag-pipeline.ipynb) |
+| 7 | [07-rag-with-langchain.ipynb](notebooks_ru/07-rag-with-langchain.ipynb) | Тот же конвейер на LangChain, в разы короче | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/minaevd/RAG-crash-course/blob/main/notebooks_ru/07-rag-with-langchain.ipynb) |
 
 Оригинальные ноутбуки на английском лежат в папке [notebooks/](notebooks/).
 
 ## С чего начать
+
+### Быстрее всего: Google Colab
+
+Нажмите любой значок «Open in Colab» в таблице выше. Ничего устанавливать
+не нужно: первая ячейка с кодом в каждом ноутбуке сама ставит пакеты и
+скачивает данные курса. Понадобится только ключ OpenAI API, сохранённый в
+Colab Secrets (значок ключа на левой панели) под именем OPENAI_API_KEY с
+включённым доступом для ноутбука (Notebook access). Подробности в
+[SETUP.ru.md](SETUP.ru.md#запуск-в-google-colab).
+
+### На своём компьютере
 
 Следуйте инструкции [SETUP.ru.md](SETUP.ru.md). В ней описано всё, от
 установки Python до получения ключа OpenAI API. Вся настройка занимает
