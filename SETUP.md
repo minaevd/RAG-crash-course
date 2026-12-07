@@ -5,6 +5,9 @@
 This guide takes you from a blank machine to running the notebooks.
 Follow it top to bottom. It covers macOS, Windows, and Linux.
 
+Prefer not to install anything? Skip to
+[Run in Google Colab](#run-in-google-colab) at the end.
+
 ## 1. Install Python
 
 You need Python 3.10 or newer.
@@ -117,6 +120,28 @@ Your browser opens. In the left sidebar, go into the notebooks folder
 and open 01-what-is-rag.ipynb. Run cells with Shift+Enter.
 
 That is it. You are ready.
+
+## Run in Google Colab
+
+Google Colab runs the notebooks in your browser on Google's machines, for
+free. You need a Google account and an OpenAI API key (step 5 above shows
+how to get one).
+
+1. Open a notebook with its "Open in Colab" badge, in the README or at the
+   top of the notebook.
+2. Click the key icon (Secrets) in the left sidebar. Add a secret named
+   OPENAI_API_KEY, paste your key as the value, and turn on Notebook access.
+3. Run the first code cell, under "Running in Google Colab". It installs
+   the packages, downloads this repository (for the data/ folder), and
+   loads your key. Then run the rest of the notebook as usual.
+
+Each Colab notebook runs on its own fresh machine, so nothing carries over
+between notebooks. Notebook 06 rebuilds the vector database from notebook
+05 in its setup cell, so you can open it directly. To keep your own changes,
+use File, then "Save a copy in Drive".
+
+The Ollama alternative below does not work in Colab; use it on your own
+computer.
 
 ## Free alternative: Ollama instead of OpenAI
 
